@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Climate Monitor</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<header><div><span class="eyebrow">INTERNET OF THINGS · PROTOTIPO DIGITAL</span><h1>Smart Climate Monitor</h1><p>Monitoreo ambiental de temperatura y humedad</p></div><span class="pill">● SIMULACIÓN ACTIVA</span></header>
+<main>
+  <section class="notice">Los valores mostrados son <b>datos simulados</b>; no provienen de un sensor físico.</section>
+  <section class="metrics">
+    <article class="metric"><span>Temperatura</span><strong id="temperature">-- °C</strong><small id="temp-state">Esperando datos</small></article>
+    <article class="metric"><span>Humedad relativa</span><strong id="humidity">-- %</strong><small id="humidity-state">Esperando datos</small></article>
+    <article class="metric"><span>Mediciones guardadas</span><strong id="count">0</strong><small>Registros en SQLite</small></article>
+  </section>
+  <section class="actions"><div><h2>Panel de monitoreo</h2><p id="updated">Sin actualización</p></div><button id="new-reading">＋ Generar medición</button></section>
+  <section class="charts"><article><h3>Temperatura (°C)</h3><canvas id="tempChart"></canvas></article><article><h3>Humedad relativa (%)</h3><canvas id="humidityChart"></canvas></article></section>
+  <section class="table-wrap"><h3>Historial de mediciones</h3><table><thead><tr><th>ID</th><th>Temperatura</th><th>Humedad</th><th>Fecha y hora</th><th>Origen</th></tr></thead><tbody id="history"></tbody></table></section>
+</main>
+<footer>Smart Climate Monitor · Proyecto académico de Metodologías de Desarrollo de Software</footer>
+<script src="/static/js/dashboard.js"></script>
+</body></html>

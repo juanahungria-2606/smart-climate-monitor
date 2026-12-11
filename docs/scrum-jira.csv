@@ -1,0 +1,15 @@
+Issue Type,Summary,Description,Priority,Story Points,Fix Version/s
+Epic,Simulación de adquisición,Generar datos virtuales de temperatura y humedad,High,,
+Epic,Backend y API REST,Exponer servicios para consulta e inserción,High,,
+Epic,Persistencia de datos,Guardar mediciones en SQLite,Highest,,
+Epic,Dashboard,Visualizar indicadores e historial,High,,
+Epic,Calidad y documentación,Validar y documentar la solución,Medium,,
+Story,SM-01 Generar lectura ambiental,"Como usuario quiero generar una lectura simulada para observar variables ambientales",High,3,V1.0 MVP
+Story,SM-02 Persistir mediciones,"Como usuario quiero guardar cada lectura para consultar el historial",Highest,5,V1.0 MVP
+Story,SM-03 Consultar historial,"Como usuario quiero consultar mediciones anteriores para revisar tendencias",High,3,V1.0 MVP
+Story,SM-04 Visualizar indicadores,"Como usuario quiero ver temperatura y humedad actuales para conocer el estado",High,5,V1.0 MVP
+Story,SM-05 Consultar estadísticas,"Como usuario quiero ver promedios para resumir las mediciones",Medium,3,V1.1 Mejoras
+Story,SM-06 Validar entradas,"Como sistema quiero rechazar datos fuera de rango para proteger la integridad",High,3,V1.0 MVP
+Story,SM-07 Preparar integración física,"Como desarrollador quiero aislar el adaptador del sensor para facilitar una futura Raspberry Pi",Low,5,V2.0 Hardware
+Task,SM-08 Automatizar pruebas,Crear pruebas de API y persistencia,High,3,V1.0 MVP
+Task,SM-09 Documentar arquitectura,Documentar componentes y flujo cliente-servidor,Medium,2,V1.1 Mejoras
